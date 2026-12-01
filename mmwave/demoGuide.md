@@ -110,7 +110,7 @@ out_of_box_1843_mss\isk
 [SUCCESS] Program Load completed successfully.
 ```
 ---
-
+如果长时间卡住在传输界面，建议重装uniflash
 # 6. 使用 mmWave Demo Visualizer
 
 ## 6.1 切换运行模式
